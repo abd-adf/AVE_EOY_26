@@ -16,7 +16,8 @@ Campagne de fin d'année 2026 : « Refusons la pauvreté, agissons ensemble ! »
 
 ## Liens
 
-- Formulaire de don : https://jedonne.vivre-ensemble.be/fr-FR/p/avent-2026
+- Formulaire de don (LP, popup) : https://jedonne.vivre-ensemble.be/fr-FR/p/avent-2026
+- Formulaires de don emails : `https://jedonne.vivre-ensemble.be/fr-FR/p/avent-2026-emailing-<1|2|3|4>` (un formulaire par email)
 - Images : https://adfinitas.b-cdn.net/AVE/EOY26/
 - Les UTM reçus par la LP sont transmis au formulaire ; par défaut `utm_medium=lp&utm_source=campagne&utm_campaign=eoy`.
 - Emails : merge tags de l'ESP conservés (`{{Recipient.Email}}`, `{{Unsubscribe}}`, `{{{EmailPreferenceCenter_543}}}`), UTM `utm_medium=email&utm_source=<e1-coeursdf|e2-oasis|e3-le26|defisc>&utm_campaign=eoy`.
